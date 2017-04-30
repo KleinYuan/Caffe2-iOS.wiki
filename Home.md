@@ -21,7 +21,7 @@ Main purpose of this repo is to share a project build natively based on Caffe2/ 
 
 - [ ] Feature of a dashboard showing the performance of mobile device in real time
 
-- [ ] Wrap with Metal
+- [ ] Wrap with Metal when official code is out
 
 - [ ] Feature allowing users to train a small number of datasets on mobile device
 

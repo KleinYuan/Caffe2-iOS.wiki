@@ -21,3 +21,4 @@ Main purpose of this repo is to share a project build natively based on Caffe2/ 
 
 - [ ] Feature of a dashboard showing the performance of mobile device in real time
 
+- [ ] *A CocoaPod to allow you guys setup everything with on click (which is friendly for mobile developers but potentially losing some flexibilities of Caffe2/OpenCV2, and therefore, still debatable)

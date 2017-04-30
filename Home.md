@@ -1,6 +1,6 @@
 ## Intro
 
-Caffe2[https://caffe2.ai/docs] is a deep learning framework that provides an easy and straightforward way for you to experiment with deep learning and leverage community contributions of new models and algorithms.
+[Caffe2](https://caffe2.ai/docs) is a deep learning framework that provides an easy and straightforward way for you to experiment with deep learning and leverage community contributions of new models and algorithms.
 
 Most important thing is that the performance is good for mobile devices and here we share how Caffe2 rocks on iOS.
 

@@ -15,13 +15,13 @@ Main purpose of this repo is to share a project build natively based on Caffe2/ 
 
 - [X] Feature to show a real time classifier via Camera with a pre-trained [Squeezenet](https://github.com/caffe2/models/tree/master/squeezenet) Caffe2 model
 
-- [ ] Feature allowing users to upload their own Photo to test the performance
+- [X] Feature allowing users to upload their own Photo to test the performance
 
 - [ ] Feature allowing users to upload their own Caffe2 model and test it
 
-- [ ] Feature of a dashboard showing the performance of mobile device in real time
+- [X] Feature of a dashboard showing the performance of mobile device in real time
 
-- [ ] Wrap with Metal when official code is out
+- [ ] Wrap with Metal GPU Acceleration when official code is out
 
 - [ ] Feature allowing users to train a small number of datasets on mobile device
 

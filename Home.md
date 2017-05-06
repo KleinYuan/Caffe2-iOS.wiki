@@ -28,6 +28,4 @@ Main purpose of this repo is to share a project build natively based on Caffe2/ 
 
 - [ ] Wrap with Metal GPU Acceleration when official code is out
 
-- [ ] Feature allowing users to train a small number of datasets on mobile device
-
 - [ ] *A CocoaPod to allow you guys setup everything with on click (which is friendly for mobile developers but potentially losing some flexibilities of Caffe2/OpenCV2 for Machine Learning Scientists, and therefore, still debatable)

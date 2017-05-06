@@ -4,6 +4,11 @@
 
 Most important thing is that the performance is good for mobile devices and here we share how Caffe2 rocks on iOS.
 
+## Multiple level of developers
+
+We here provide multiple versions for users in case that different people have different levels of requirements.
+
+Check it out here: [Versions](https://github.com/KleinYuan/Caffe2-iOS/wiki/Versions)
 
 ## Scope
 

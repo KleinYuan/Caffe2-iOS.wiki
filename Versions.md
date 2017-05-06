@@ -11,7 +11,7 @@
 
 ## Experts
 
-2-0-stable (coming soon): A stable version, providing more features for experienced developers, not only just showing how to wrap `Caffe2` with `iOS` and also providing more features for higher level tests.
+2-0-stable (coming soon, testing): A stable version, providing more features for experienced developers, not only just showing how to wrap `Caffe2` with `iOS` and also providing more features for higher level tests.
 
 - [X] Demo
 - [X] Upload Photos
@@ -20,3 +20,4 @@
 - [X] Showing memory/elapse/model names in live detection
 - [X] Upload `init` and `predict` models through `URL` and test it with your own photos
 - [X] Increased the model size limit to 500MB
+- [ ] Wrap with Metal GPU Acceleration when official code is out

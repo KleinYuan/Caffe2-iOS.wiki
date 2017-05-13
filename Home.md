@@ -24,7 +24,7 @@ Main purpose of this repo is to share a project build natively based on Caffe2/ 
 
 - [X] Feature of a dashboard showing the performance of mobile device in real time
 
-- [ ] Feature allowing users to upload their own Caffe2 model and test it
+- [X] Feature allowing users to upload their own Caffe2 model and test it
 
 - [ ] Wrap with Metal GPU Acceleration when official code is out
 

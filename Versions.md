@@ -3,8 +3,9 @@
 
 [1-0-stable](https://github.com/KleinYuan/Caffe2-iOS/tree/1-0-stable): A stable version, simply showing you how to wrap `Caffe2` with `iOS`.
 
-- [X] Demo
-- [X] Upload Photos
+- [X] Demo Caffe2 Wrapper working with iOS
+- [X] Upload Photos for testing
+- [X] Displaying Memory Consumption and Time Elapse
 - [X] Live detection
 - [X] model size is limited to 64MB
 

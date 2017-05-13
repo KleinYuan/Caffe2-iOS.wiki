@@ -20,4 +20,5 @@
 - [X] Showing memory/elapse/model names in live detection
 - [X] Upload `init` and `predict` models through `URL` and test it with your own photos
 - [X] Increased the model size limit to 500MB
+- [X] Local model management
 - [ ] Wrap with Metal GPU Acceleration when official code is out

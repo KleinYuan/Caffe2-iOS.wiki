@@ -11,7 +11,7 @@
 
 ## Experts
 
-2-0-stable (coming soon, testing): A stable version, providing more features for experienced developers, not only just showing how to wrap `Caffe2` with `iOS` and also providing more features for higher level tests.
+[2-0-stable](https://github.com/KleinYuan/Caffe2-iOS/tree/2-0-stable): A stable version, providing more features for experienced developers, not only just showing how to wrap `Caffe2` with `iOS` and also providing more features for higher level tests.
 
 - [X] Demo
 - [X] Upload Photos
